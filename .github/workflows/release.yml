@@ -24,12 +24,12 @@ jobs:
             goarch: arm64
             binary: blocknet
             asset: blocknet-arm64-linux
-          - os: macos-14
+          - os: macos-15
             goos: darwin
             goarch: arm64
             binary: blocknet
             asset: blocknet-arm64-macos
-          - os: macos-14
+          - os: macos-15
             goos: darwin
             goarch: amd64
             binary: blocknet
