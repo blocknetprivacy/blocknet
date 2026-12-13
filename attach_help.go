@@ -431,7 +431,7 @@ func helpCommandDetails() map[string]helpEntry {
 			description:   []string{"Shows the Blocknet version."},
 			useWhen:       []string{"you are reporting bugs or checking for updates"},
 			exampleInput:  []string{"> version"},
-			exampleOutput: []string{"# blocknet v1.2.1"},
+			exampleOutput: []string{"# blocknet v1.3.0"},
 		},
 		"bump": {
 			usage:        []string{"bump <txid>"},
@@ -483,7 +483,7 @@ func helpCommandDetails() map[string]helpEntry {
 			description:   []string{"Shows project info, links and third-party libraries."},
 			useWhen:       []string{"you want project details"},
 			exampleInput:  []string{"> about"},
-			exampleOutput: []string{"# About", "", "  Blocknet v1.2.1"},
+			exampleOutput: []string{"# About", "", "  Blocknet v1.3.0"},
 		},
 		"license": {
 			usage:         []string{"license"},
